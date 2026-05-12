@@ -1,0 +1,14 @@
+# Synapse system — Python dependencies
+
+# Web framework (synapse_server.py)
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# YAML frontmatter parsing (memory files)
+pyyaml>=6.0
+
+# HTTP client (Ollama + Qdrant calls from dreaming daemon)
+requests>=2.31.0
+
+# Voice pipeline transcription
+openai-whisper>=20231117

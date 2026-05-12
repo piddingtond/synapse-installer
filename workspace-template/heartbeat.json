@@ -1,0 +1,14 @@
+{
+  "now": "",
+  "last_user_input": "",
+  "last_skill_call": "",
+  "last_outbound_message": "",
+  "active_background_tasks": [],
+  "active_chat_session": false,
+  "last_deep_sleep": null,
+  "last_rem": null,
+  "rem_count_today": 0,
+  "deep_sleep_count_today": 0,
+  "health_status": "GREEN",
+  "no_dream_until": null
+}

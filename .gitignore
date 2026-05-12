@@ -1,0 +1,11 @@
+﻿*.env
+.env.*
+*.key
+*.pem
+__pycache__/
+*.pyc
+*.npz
+*.log
+node_modules/
+.DS_Store
+Thumbs.db

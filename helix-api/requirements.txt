@@ -1,0 +1,42 @@
+# Helix API — Python dependencies
+
+# Web framework
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9      # file uploads
+
+# Anthropic
+anthropic>=0.25.0
+
+# Redis
+redis[asyncio]>=5.0.4
+
+# HTTP client (web search tool)
+httpx>=0.27.0
+
+# Config
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+
+# File watching (watcher daemon)
+watchdog>=4.0.0
+
+# Multi-provider LLM routing
+litellm>=1.45.0
+
+# Interactive setup menu
+questionary>=2.0.1
+rich>=13.0.0
+
+# Neo4j graph memory (MegaMem / MemBoot / MemPalace)
+neo4j>=5.0
+
+# Semantic vector search (runs fully local, no API key needed)
+sentence-transformers>=2.7.0
+
+# HTTP client (Telegram bot + web tools)
+httpx>=0.27.0
+
+python-telegram-bot>=21.0
+openai-whisper>=20231117
+youtube-transcript-api>=1.2.4

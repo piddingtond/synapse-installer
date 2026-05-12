@@ -1,0 +1,5 @@
+{
+  "schema_version": "1",
+  "description": "Helix curated relationship graph — edges between memory nodes",
+  "edges": []
+}
